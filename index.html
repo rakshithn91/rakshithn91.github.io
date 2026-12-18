@@ -1,0 +1,62 @@
+---
+layout: default
+title: Home
+---
+<header class="hero">
+  <div class="wrap">
+    <img class="photo" src="{{ '/assets/files/photo.jpg' | relative_url }}" alt="Dr. Rakshith N">
+    <div>
+      <h1>Dr. Rakshith N</h1>
+      <p class="role">Associate Professor<br>Department of Information Science &amp; Engineering<br>PES College of Engineering, Mandya, Karnataka</p>
+      <div class="links">
+        <a href="mailto:{{ site.email }}">Email</a>
+        {% if site.scholar != "" %}<a href="{{ site.scholar }}">Google Scholar</a>{% endif %}
+        {% if site.orcid != "" %}<a href="{{ site.orcid }}">ORCID</a>{% endif %}
+        {% if site.scopus != "" %}<a href="{{ site.scopus }}">Scopus</a>{% endif %}
+        {% if site.linkedin != "" %}<a href="{{ site.linkedin }}">LinkedIn</a>{% endif %}
+        {% if site.github != "" %}<a href="{{ site.github }}">GitHub</a>{% endif %}
+        {% if site.cv != "" %}<a href="{{ site.cv | relative_url }}">CV (PDF)</a>{% endif %}
+      </div>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>About</h2>
+    <p>I am an Associate Professor in the Department of Information Science and Engineering at PES College of Engineering, Mandya. My work combines software development, machine learning and engineering education. On this site I share datasets, tool and simulator guides, and step-by-step tutorials for students and researchers, along with my own research.</p>
+    <!-- EDIT: add qualifications, e.g. PhD (Subject), University, Year; years of teaching experience -->
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Insights for Students &amp; Researchers</h2>
+    <div class="grid">
+      <a class="card" href="{{ '/insights/#datasets' | relative_url }}"><h3>📊 Datasets</h3><p>Public datasets for ML, IoT and security projects, with ideas for what to build.</p></a>
+      <a class="card" href="{{ '/insights/#tools' | relative_url }}"><h3>🛠️ Tools &amp; Simulators</h3><p>Practical guides to research tools such as the ONE simulator.</p></a>
+      <a class="card" href="{{ '/insights/#tutorials' | relative_url }}"><h3>💡 Tutorials</h3><p>Step-by-step ML tutorials on real datasets, with complete code.</p></a>
+    </div>
+    <h3 class="area">Latest</h3>
+    <ul class="post-list">
+      {% for post in site.posts limit:3 %}
+      <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+        <div class="meta">{{ post.date | date: "%d %b %Y" }}</div></li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Recent Publications</h2>
+    {% include stats.html %}
+    <ol class="pubs">
+      {% for p in site.data.publications limit:3 %}
+      <li>{{ p.authors }}, "{{ p.title }}." <span class="venue">{{ p.venue }}</span>, {{ p.year }}.
+        {% if p.index != "" %}<span class="badge">{{ p.index }}</span>{% endif %}</li>
+      {% endfor %}
+    </ol>
+    <p><a class="btn" href="{{ '/publications/' | relative_url }}">All publications →</a></p>
+  </div>
+</section>

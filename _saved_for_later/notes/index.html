@@ -1,0 +1,28 @@
+---
+layout: default
+title: Teaching & Notes
+description: Unit-wise engineering notes with examples by Dr. Rakshith N — Java, machine learning, computer networks and more.
+---
+<div class="wrap">
+  <div class="page-head">
+    <h1>Teaching &amp; Notes</h1>
+    <p>Course pages with syllabus and slides, and unit-wise notes with examples.</p>
+  </div>
+  <div class="subject-group">
+    <h2>Courses</h2>
+    <div class="grid">
+      <a class="card" href="{{ '/courses/computer-networks/' | relative_url }}"><h3>Computer Networks</h3><p>{{ site.data.course_cn.modules.size }} modules · module-wise syllabus, slides and textbook sections</p></a>
+    </div>
+  </div>
+  {% assign by_subject = site.notes | sort: "order" | group_by: "subject" %}
+  {% for group in by_subject %}
+  <div class="subject-group">
+    <h2>{{ group.name }}</h2>
+    <div class="grid">
+      {% for n in group.items %}
+      <a class="card" href="{{ n.url | relative_url }}"><h3>{{ n.title }}</h3><p>{{ n.description }}</p></a>
+      {% endfor %}
+    </div>
+  </div>
+  {% endfor %}
+</div>

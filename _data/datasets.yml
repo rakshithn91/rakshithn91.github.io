@@ -1,0 +1,115 @@
+# Dataset directory shown on the Insights page.
+# area is used for grouping. ideas = what students/researchers can build with it.
+# Always check each dataset's licence and citation requirement before use.
+
+- name: "CIC-DDoS2019"
+  area: "Network Security & Intrusion Detection"
+  provider: "Canadian Institute for Cybersecurity, UNB"
+  link: "https://www.unb.ca/cic/datasets/ddos-2019.html"
+  about: "Labelled network flows (about 80 CICFlowMeter features) covering modern reflection and exploitation DDoS attacks such as DNS, LDAP, NTP, SYN and UDP floods."
+  ideas:
+    - "Binary DDoS vs benign classification with classical ML"
+    - "Multi-class attack-type detection"
+    - "Feature selection for lightweight, real-time detectors"
+  guide: "/insights/2026/ddos-detection-random-forest-cic-ddos2019/"
+
+- name: "CIC-IDS2017"
+  area: "Network Security & Intrusion Detection"
+  provider: "Canadian Institute for Cybersecurity, UNB"
+  link: "https://www.unb.ca/cic/datasets/ids-2017.html"
+  about: "Five days of realistic traffic with brute force, DoS, web attacks, infiltration, botnet and port-scan activity."
+  ideas:
+    - "Compare ML and deep learning IDS models"
+    - "Cross-day generalisation experiments"
+    - "Handling class imbalance (SMOTE, class weights)"
+
+- name: "NSL-KDD"
+  area: "Network Security & Intrusion Detection"
+  provider: "Canadian Institute for Cybersecurity, UNB"
+  link: "https://www.unb.ca/cic/datasets/nsl.html"
+  about: "A cleaned version of the classic KDD'99 dataset. Small and easy to start with, though dated."
+  ideas:
+    - "First IDS project for UG students"
+    - "Benchmarking against published baselines"
+
+- name: "UNSW-NB15"
+  area: "Network Security & Intrusion Detection"
+  provider: "UNSW Canberra Cyber"
+  link: "https://research.unsw.edu.au/projects/unsw-nb15-dataset"
+  about: "Hybrid real and synthetic traffic with nine attack families and ready-made training and testing splits."
+  ideas:
+    - "Attack-family classification"
+    - "Explainable IDS using SHAP or LIME"
+
+- name: "CICIoT2023"
+  area: "IoT, Smart Agriculture & WSN"
+  provider: "Canadian Institute for Cybersecurity, UNB"
+  link: "https://www.unb.ca/cic/datasets/iotdataset-2023.html"
+  about: "Attacks executed against a large real IoT topology of over 100 devices, across many attack types."
+  ideas:
+    - "IoT intrusion detection for edge devices"
+    - "Lightweight models for resource-constrained hardware"
+
+- name: "TON_IoT"
+  area: "IoT, Smart Agriculture & WSN"
+  provider: "UNSW Canberra Cyber"
+  link: "https://research.unsw.edu.au/projects/toniot-datasets"
+  about: "Telemetry from IoT/IIoT sensors, operating-system logs and network traffic in one testbed. Useful for smart agriculture and smart city security."
+  ideas:
+    - "Intrusion detection in smart agriculture IoT"
+    - "Multi-source (sensor + network) anomaly detection"
+
+- name: "Intel Berkeley Research Lab Sensor Data"
+  area: "IoT, Smart Agriculture & WSN"
+  provider: "MIT CSAIL (Intel Berkeley Research Lab)"
+  link: "https://db.csail.mit.edu/labdata/labdata.html"
+  about: "Temperature, humidity, light and voltage readings from 54 sensor nodes deployed in a lab, plus node locations."
+  ideas:
+    - "Faulty-sensor and anomaly detection in WSN"
+    - "Energy-aware data aggregation studies"
+    - "Missing-value imputation for sensor streams"
+
+- name: "PlantVillage"
+  area: "IoT, Smart Agriculture & WSN"
+  provider: "PlantVillage project"
+  link: "https://github.com/spMohanty/PlantVillage-Dataset"
+  about: "Tens of thousands of labelled leaf images of healthy and diseased crops."
+  ideas:
+    - "Crop disease detection with CNNs and transfer learning"
+    - "Mobile app for farmers using a lightweight model"
+
+- name: "Oxford 102 Flowers"
+  area: "Computer Vision"
+  provider: "Visual Geometry Group, University of Oxford"
+  link: "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/"
+  about: "Images of 102 flower categories common in the UK, with standard splits."
+  ideas:
+    - "Fine-grained image classification"
+    - "Comparing real vs synthetic training data"
+
+- name: "CIFAR-10"
+  area: "Computer Vision"
+  provider: "University of Toronto"
+  link: "https://www.cs.toronto.edu/~kriz/cifar.html"
+  about: "60,000 small colour images in 10 classes. The standard starting point for CNN projects."
+  ideas:
+    - "Build and tune a CNN from scratch"
+    - "CPU vs GPU training-time comparison"
+
+- name: "MS COCO"
+  area: "Computer Vision"
+  provider: "COCO Consortium"
+  link: "https://cocodataset.org/"
+  about: "Large-scale images with object annotations and five human-written captions per image."
+  ideas:
+    - "Image caption generation (CNN + LSTM / transformer)"
+    - "Object detection and segmentation"
+
+- name: "Student Performance"
+  area: "Educational Data Mining"
+  provider: "UCI Machine Learning Repository"
+  link: "https://archive.ics.uci.edu/dataset/320/student+performance"
+  about: "Grades of secondary school students along with demographic, social and study-habit attributes."
+  ideas:
+    - "Predicting academic performance from study behaviour"
+    - "Finding the learning factors that matter most"

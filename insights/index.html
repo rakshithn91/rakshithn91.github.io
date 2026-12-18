@@ -1,0 +1,54 @@
+---
+layout: default
+title: Insights for Students and Researchers
+description: Datasets for ML, IoT and network security projects, ONE simulator and tool guides, tutorials and research tips for engineering students and researchers.
+---
+<div class="wrap">
+  <div class="page-head">
+    <h1>Insights for Students &amp; Researchers</h1>
+    <p>Datasets worth using, how to use simulators and tools, and hands-on tutorials, collected from my teaching and research.</p>
+    <div class="links">
+      <a href="#datasets">Datasets</a>
+      <a href="#tools">Tools &amp; Simulators</a>
+      <a href="#tutorials">Tutorials</a>
+    </div>
+  </div>
+
+  <section id="datasets">
+    <h2>Dataset Directory</h2>
+    <p>Public datasets for student projects and research papers, grouped by area, with ideas for what you can build. Check each dataset's licence and cite it as its creators ask.</p>
+    {% assign by_area = site.data.datasets | group_by: "area" %}
+    {% for g in by_area %}
+    <h3 class="area">{{ g.name }}</h3>
+    <div class="grid">
+      {% for d in g.items %}
+      <div class="card ds">
+        <h3><a href="{{ d.link }}">{{ d.name }}</a></h3>
+        <p class="prov">{{ d.provider }}</p>
+        <p>{{ d.about }}</p>
+        <p class="ideas-h">What you can do with it</p>
+        <ul class="ideas">{% for i in d.ideas %}<li>{{ i }}</li>{% endfor %}</ul>
+        {% if d.guide %}<p><a href="{{ d.guide | relative_url }}">Step-by-step tutorial →</a></p>{% endif %}
+      </div>
+      {% endfor %}
+    </div>
+    {% endfor %}
+  </section>
+
+  {% assign cats = "tools:Tools & Simulators:Tools,tutorials:Tutorials:Tutorials" | split: "," %}
+  {% for c in cats %}
+    {% assign parts = c | split: ":" %}
+    {% assign items = site.posts | where: "category_name", parts[2] %}
+    <section id="{{ parts[0] }}">
+      <h2>{{ parts[1] }}</h2>
+      {% if items.size > 0 %}
+      <ul class="post-list">
+        {% for post in items %}
+        <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+          <div class="meta">{{ post.date | date: "%d %b %Y" }}{% if post.description %} · {{ post.description }}{% endif %}</div></li>
+        {% endfor %}
+      </ul>
+      {% else %}<p class="meta">Coming soon.</p>{% endif %}
+    </section>
+  {% endfor %}
+</div>

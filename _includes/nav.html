@@ -1,0 +1,12 @@
+<nav>
+  <div class="wrap">
+    <a class="brand" href="{{ '/' | relative_url }}">Dr. Rakshith N</a>
+    <input type="checkbox" id="menu-toggle" aria-label="Menu">
+    <label for="menu-toggle" class="menu-btn">☰</label>
+    <ul>
+      {% for item in site.data.navigation %}
+      <li><a href="{{ item.url | relative_url }}" {% if page.url == item.url %}class="active"{% endif %}>{{ item.title }}</a></li>
+      {% endfor %}
+    </ul>
+  </div>
+</nav>

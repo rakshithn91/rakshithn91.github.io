@@ -1,0 +1,83 @@
+# Computer Networks — course page data.
+# To switch on a slides button, paste the Drive link ("Anyone with the link – Viewer") into slides: "".
+
+title: "Computer Networks"
+semester: ""          # e.g. "V Semester, ISE"
+year: ""              # e.g. "2026–27"
+total_hours: 40
+summary: "How the Internet works, layer by layer: applications and DNS, TCP and UDP, IP addressing and routing, data link protocols, and network security, ending with an introduction to cloud networking."
+
+modules:
+  - number: 1
+    title: "Fundamentals + Application Layer"
+    hours: 8
+    topics:
+      - "Overview of the Internet, network edge, network core"
+      - "Delay, loss and throughput in packet-switched networks"
+      - "The OSI reference model, the TCP/IP reference model, encapsulation"
+      - "The Application Layer: DNS"
+      - "The World Wide Web: architectural overview"
+    tb1: "1.1, 1.2, 1.3, 1.4, 1.5.2"
+    tb2: "1.2, 1.4.1, 1.4.2, 7.1, 7.3.1"
+    slides: ""
+
+  - number: 2
+    title: "Transport Layer"
+    hours: 8
+    topics:
+      - "Elements of transport protocols"
+      - "Connectionless transport: UDP"
+      - "Connection-oriented transport: TCP"
+      - "Principles of congestion control"
+    tb1: "3.3, 3.5, 3.6"
+    tb2: "6.2"
+    slides: ""
+
+  - number: 3
+    title: "Network Layer"
+    hours: 10
+    topics:
+      - "Forwarding and routing; virtual circuit and datagram networks"
+      - "The Internet Protocol (IP): forwarding and addressing, including IPv4 addressing and subnetting"
+      - "Routing algorithms; Internet control protocols"
+      - "Label switching and MPLS"
+      - "OSPF — an interior gateway routing protocol"
+      - "BGP — the exterior gateway routing protocol"
+    tb1: "4.1.1, 4.4"
+    tb2: "5.2, 5.6.4, 5.6.5, 5.6.6, 5.6.7"
+    slides: ""
+
+  - number: 4
+    title: "Data Link Layer + Switching"
+    hours: 7
+    topics:
+      - "Data link layer design issues"
+      - "Error detection and correction"
+      - "Elementary data link protocols"
+      - "Sliding window protocols"
+    tb1: ""
+    tb2: "3.1, 3.2, 3.3, 3.4"
+    slides: ""
+
+  - number: 5
+    title: "Network Security"
+    hours: 7
+    topics:
+      - "Communication security: IPsec, firewalls, virtual private networks, wireless security"
+      - "Web security: threats, secure naming, SSL — the Secure Sockets Layer"
+      - "Introduction to cloud networking: AWS VPC and Azure VNet (conceptual, based on IP addressing, subnetting and routing)"
+    tb1: ""
+    tb2: "8.6, 8.9.1, 8.9.2, 8.9.3"
+    slides: ""
+
+textbooks:
+  - label: "Textbook 1"
+    authors: "James F. Kurose and Keith W. Ross"
+    title: "Computer Networking: A Top-Down Approach"
+    edition: "6th Edition, Pearson"
+    link: ""          # optional: publisher or bookstore page
+  - label: "Textbook 2"
+    authors: "Andrew S. Tanenbaum and David J. Wetherall"
+    title: "Computer Networks"
+    edition: "5th Edition, Pearson"
+    link: ""

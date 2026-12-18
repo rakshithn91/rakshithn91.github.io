@@ -1,0 +1,10 @@
+# Update these numbers from your Scopus profile now and then.
+as_of: "December 2026"
+source: "Scopus"
+stats:
+  - label: "Documents"
+    value: 14
+  - label: "Citations"
+    value: 33
+  - label: "h-index"
+    value: 4

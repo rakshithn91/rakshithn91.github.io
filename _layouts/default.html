@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  {% seo %}
+  {% feed_meta %}
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  {% if site.google_analytics != "" %}
+  <script async src="https://www.googletagmanager.com/gtag/js?id={{ site.google_analytics }}"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', '{{ site.google_analytics }}');
+  </script>
+  {% endif %}
+</head>
+<body>
+  {% include nav.html %}
+  <main>
+    {{ content }}
+  </main>
+  <footer>
+    <div class="wrap">
+      © {{ site.time | date: "%Y" }} {{ site.author }} · Dept. of ISE, PES College of Engineering, Mandya ·
+      <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+      {% if site.goatcounter != "" %}
+      <div id="visits" class="visits" hidden>👁 <strong id="visit-count"></strong> visitors since launch</div>
+      {% endif %}
+    </div>
+  </footer>
+  {% if site.goatcounter != "" %}
+  <script data-goatcounter="https://{{ site.goatcounter }}.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+  <script>
+    fetch('https://{{ site.goatcounter }}.goatcounter.com/counter/TOTAL.json')
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (d) {
+        if (!d || !d.count) return;
+        document.getElementById('visit-count').textContent = d.count;
+        document.getElementById('visits').hidden = false;
+      })
+      .catch(function () {});
+  </script>
+  {% endif %}
+</body>
+</html>

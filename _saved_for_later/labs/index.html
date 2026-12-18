@@ -1,0 +1,22 @@
+---
+layout: default
+title: Lab Programs
+description: Engineering lab programs with explained code, sample output and viva questions — Java, Python, machine learning.
+---
+<div class="wrap">
+  <div class="page-head">
+    <h1>Lab Programs</h1>
+    <p>Each program comes with explained code, sample output and viva questions.</p>
+  </div>
+  {% assign by_subject = site.labs | sort: "order" | group_by: "subject" %}
+  {% for group in by_subject %}
+  <div class="subject-group">
+    <h2>{{ group.name }}</h2>
+    <ul class="post-list">
+      {% for l in group.items %}
+      <li><a href="{{ l.url | relative_url }}">{{ l.title }}</a><div class="meta">{{ l.description }}</div></li>
+      {% endfor %}
+    </ul>
+  </div>
+  {% endfor %}
+</div>

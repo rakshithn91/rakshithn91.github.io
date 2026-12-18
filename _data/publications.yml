@@ -1,0 +1,144 @@
+# Add one block per paper, newest first.
+# type: journal | conference | book-chapter
+# Your name is wrapped in <strong>…</strong> so it shows in bold.
+# Leave any field as "" to hide it.
+
+- title: "Fire Bloom: Energy-Efficient Cluster-Based Routing Protocol for Scalable Wireless Sensor Networks"
+  authors: "<strong>Nagaraju R.</strong>, Seetaram J., Balakrishna S., Prasad D., Subramanyam P.N.V.B., Goda S."
+  venue: "Journal of ICT Research and Applications"
+  year: 2026
+  type: journal
+  index: "Scopus"
+  doi: "https://doi.org/10.5614/itbj.ict.res.appl.2026.20.3.1"
+  pdf: ""
+  code: ""
+
+- title: "Adaptive Pulse-Controlled Learning in Differential 1T1R Memristor Crossbar for Neuromorphic Computing"
+  authors: "Jimmidi S.B., <strong>Rakshith N.</strong>, Swetha M.S., Siddamsetti S., Balaramakrishna K.V., Sudhakar R.V."
+  venue: "International Journal of Computer Information Systems and Industrial Management Applications"
+  year: 2026
+  type: journal
+  index: "Scopus"
+  doi: "https://doi.org/10.70917/ijcisim-2026-1971"
+  pdf: ""
+  code: ""
+
+- title: "Impact of PVC Waste Reinforcement on the Flexural Strength of Polyester Resin Composites"
+  authors: "Haseebuddin M.R., <strong>Rakshith N.</strong>, Das A.N.M., Chethan S., Thammaiah B.K.R., Govardhan K.L., Ayan M., Nadeem M.M."
+  venue: "Journal of The Institution of Engineers (India): Series D"
+  year: 2025
+  type: journal
+  index: "Scopus"
+  doi: "https://doi.org/10.1007/s40033-025-00949-z"
+  pdf: ""
+  code: ""
+
+- title: "Multi-objective Sand Cat Swarm Optimization Algorithm for Cluster Head and Routing Path Selection in WSN"
+  authors: "<strong>Rakshith N.</strong>, Minavathi"   # CHECK author list
+  venue: "International Journal of Intelligent Engineering and Systems"
+  year: 2023
+  type: journal
+  index: ""
+  doi: "https://doi.org/10.22266/ijies2023.1231.27"
+  pdf: ""
+  code: ""
+
+- title: "Hybrid Energy Harvesting Model for Attaining Energy Neutrality in IoT-based Smart Agricultural System"
+  authors: "<strong>Rakshith Nagaraj</strong>, Minavathi"
+  venue: "International Journal of Engineering Trends and Technology, vol. 71, no. 7"
+  year: 2023
+  type: journal
+  index: ""
+  doi: "https://doi.org/10.14445/22315381/ijett-v71i7p216"
+  pdf: ""
+  code: ""
+
+- title: "AI-Powered Synthetic Data Generation for Flower Classification: A Comparative Analysis Between CPU and GPU Using Unreal Engine"
+  authors: "<strong>Rakshith N.</strong> and co-authors"   # CHECK: add full author list
+  venue: "2025 IEEE 9th International Conference on Information and Communication Technology (CICT)"
+  year: 2025
+  type: conference
+  index: "Web of Science"
+  doi: "https://doi.org/10.1109/CICT67193.2025.11399185"
+  pdf: ""
+  code: ""
+
+- title: "FCB-PGWO: Fused Convolutional Neural Network with Bidirectional Gated Recurrent Unit and Pouncing Technique in Grey Wolf Optimization for Intrusion Detection in Smart Agriculture"
+  authors: "Raghunathareddy M.V., <strong>Rakshith N.</strong>, Jagadeeswar Reddy D., Gudala L., Sandhya"
+  venue: "International Conference on Software Systems and Information Technology (SSITCON 2025)"
+  year: 2025
+  type: conference
+  index: "Scopus"
+  doi: "https://doi.org/10.1109/SSITCON66133.2025.11342264"
+  pdf: ""
+  code: ""
+
+- title: "Recurrent Issue Aware Network for Deformable Registration of Infant Brain Using Ultrasound Images"
+  authors: "Raghuramegowda S.M., Parthivi H.P., Avani D., Pratham A., <strong>Rakshith N.</strong>, Mithuna B.N."
+  venue: "2025 IEEE 4th International Conference for Advancement in Technology (ICONAT 2025)"
+  year: 2025
+  type: conference
+  index: "Scopus"
+  doi: "https://doi.org/10.1109/ICONAT66879.2025.11362906"
+  pdf: ""
+  code: ""
+
+- title: "A Systematic Modelling for Renewable Hybrid Energy Management and Harvesting Systems"
+  authors: "<strong>Nagaraj R.</strong>, Minavathi"
+  venue: "2nd IEEE International Conference on Data Science and Network Security (ICDSNS 2024)"
+  year: 2024
+  type: conference
+  index: "Scopus"
+  doi: "https://doi.org/10.1109/ICDSNS62112.2024.10691036"
+  pdf: ""
+  code: ""
+
+- title: "Deep Learning Hybrid Technique for Generation of Image Caption"
+  authors: "<strong>Rakshith N.</strong>, Manoj Gowda B.K., Preetham N., Tejas M., Baig M.I."
+  venue: "2024 International Conference on Signal Processing, Computation, Electronics, Power and Telecommunication (IConSCEPT 2024)"
+  year: 2024
+  type: conference
+  index: "Scopus"
+  doi: "https://doi.org/10.1109/IConSCEPT61884.2024.10627857"
+  pdf: ""
+  code: ""
+
+- title: "Implementing Automated Reasoning in Natural Language Processing"
+  authors: "Acharjya K., <strong>Rakshith N.</strong>, Thangarasu N., Hemalatha S., Varsha D., Srivastava A."
+  venue: "2023 2nd International Conference on Futuristic Technologies (INCOFT 2023)"
+  year: 2023
+  type: conference
+  index: "Scopus"
+  doi: "https://doi.org/10.1109/INCOFT60753.2023.10425223"
+  pdf: ""
+  code: ""
+
+- title: "Robust Handwritten Digit Recognition System using Hybrid Artificial Neural Network on FPGA"
+  authors: "Pramodhini R., Harakannanavar S.S., Akshay C.N., <strong>Rakshith N.</strong>, Shrivastava R., Gupta A."
+  venue: "2022 IEEE 2nd Mysore Sub Section International Conference (MysuruCon 2022)"
+  year: 2022
+  type: conference
+  index: "Scopus"
+  doi: "https://doi.org/10.1109/MysuruCon55714.2022.9972423"
+  pdf: ""
+  code: ""
+
+- title: "A Kiosk to Provide Information on Government Schemes to Rural Population and Other Services"
+  authors: "Rajagopal A., <strong>Rakshith N.V.</strong>, Samarth Agasthya M.S., Majumder S., Rohan R."
+  venue: "2021 IEEE International Conference on Mobile Networks and Wireless Communications (ICMNWC 2021)"
+  year: 2021
+  type: conference
+  index: "Scopus"
+  doi: "https://doi.org/10.1109/ICMNWC52512.2021.9688455"
+  pdf: ""
+  code: ""
+
+- title: "A Literature Review on Energy Harvesting for Internet of Things Applications"
+  authors: "<strong>Rakshith N.</strong>, Minavathi"
+  venue: "Lecture Notes in Electrical Engineering (Springer)"
+  year: 2019
+  type: conference
+  index: "Scopus"
+  doi: "https://doi.org/10.1007/978-981-13-5802-9_55"
+  pdf: ""
+  code: ""

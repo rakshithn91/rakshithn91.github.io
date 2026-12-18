@@ -1,0 +1,50 @@
+---
+layout: default
+title: "Computer Networks — Syllabus, Slides and Textbooks"
+description: "Computer Networks course by Dr. Rakshith N: module-wise syllabus, lecture slides and textbook sections — application, transport, network, data link layers and network security."
+permalink: /courses/computer-networks/
+---
+{% assign c = site.data.course_cn %}
+<div class="wrap">
+  <div class="page-head">
+    <p class="crumb"><a href="{{ '/notes/' | relative_url }}">Teaching &amp; Notes</a> · Course</p>
+    <h1>{{ c.title }}</h1>
+    <p>{{ c.summary }}</p>
+    <div class="course-meta">
+      <span>{{ c.modules.size }} modules</span><span>{{ c.total_hours }} hours</span>
+      {% if c.semester != "" %}<span>{{ c.semester }}</span>{% endif %}
+      {% if c.year != "" %}<span>{{ c.year }}</span>{% endif %}
+    </div>
+  </div>
+
+  {% for m in c.modules %}
+  <div class="module" id="module-{{ m.number }}">
+    <div class="mod-head">
+      <div><span class="mod-no">Module {{ m.number }}</span><h2>{{ m.title }}</h2></div>
+      <span class="mod-hours">{{ m.hours }} hours</span>
+    </div>
+    <ul class="topics">{% for t in m.topics %}<li>{{ t }}</li>{% endfor %}</ul>
+    <div class="mod-foot">
+      <div class="refs">
+        {% if m.tb1 != "" %}<span><strong>Textbook 1:</strong> {{ m.tb1 }}</span>{% endif %}
+        {% if m.tb2 != "" %}<span><strong>Textbook 2:</strong> {{ m.tb2 }}</span>{% endif %}
+      </div>
+      {% if m.slides != "" %}<a class="btn primary" href="{{ m.slides }}">View slides</a>
+      {% else %}<span class="btn disabled">Slides coming soon</span>{% endif %}
+    </div>
+  </div>
+  {% endfor %}
+
+  <section style="border:none">
+    <h2>Textbooks</h2>
+    <div class="grid">
+      {% for b in c.textbooks %}
+      <div class="card">
+        <p class="prov">{{ b.label }}</p>
+        <h3>{% if b.link != "" %}<a href="{{ b.link }}">{{ b.title }}</a>{% else %}{{ b.title }}{% endif %}</h3>
+        <p>{{ b.authors }}<br>{{ b.edition }}</p>
+      </div>
+      {% endfor %}
+    </div>
+  </section>
+</div>

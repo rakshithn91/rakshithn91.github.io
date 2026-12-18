@@ -1,0 +1,6 @@
+<div class="stats">
+  {% for m in site.data.metrics.stats %}
+  <div class="stat"><div class="num">{{ m.value }}</div><div class="lbl">{{ m.label }}</div></div>
+  {% endfor %}
+  <div class="stat-note">{{ site.data.metrics.source }}, {{ site.data.metrics.as_of }}</div>
+</div>

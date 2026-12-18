@@ -1,0 +1,41 @@
+---
+layout: default
+title: Publications
+description: Research publications of Dr. Rakshith N — journal and conference papers in machine learning, network security and engineering education.
+permalink: /publications/
+---
+<div class="wrap">
+  <div class="page-head">
+    <h1>Publications</h1>
+    <p>Journal articles and conference papers in machine learning, IoT energy harvesting, wireless sensor networks and security.</p>
+    {% include stats.html %}
+    <div class="links">
+      {% if site.scopus != "" %}<a href="{{ site.scopus }}">Scopus profile</a>{% endif %}
+      {% if site.orcid != "" %}<a href="{{ site.orcid }}">ORCID</a>{% endif %}
+      {% if site.scholar != "" %}<a href="{{ site.scholar }}">Google Scholar</a>{% endif %}
+    </div>
+  </div>
+
+  {% assign groups = "journal:Journal Papers,conference:Conference Papers,book-chapter:Book Chapters" | split: "," %}
+  {% for g in groups %}
+    {% assign parts = g | split: ":" %}
+    {% assign items = site.data.publications | where: "type", parts[0] %}
+    {% if items.size > 0 %}
+    <section style="border:none;padding-top:10px">
+      <h2>{{ parts[1] }}</h2>
+      <ol class="pubs">
+        {% for p in items %}
+        <li>{{ p.authors }}, "<strong>{{ p.title }}</strong>." <span class="venue">{{ p.venue }}</span>, {{ p.year }}.
+          {% if p.index != "" %}<span class="badge">{{ p.index }}</span>{% endif %}
+          <div class="pub-links">
+            {% if p.doi != "" %}<a href="{{ p.doi }}">DOI</a>{% endif %}
+            {% if p.pdf != "" %}<a href="{{ p.pdf | relative_url }}">PDF</a>{% endif %}
+            {% if p.code != "" %}<a href="{{ p.code }}">Code</a>{% endif %}
+          </div>
+        </li>
+        {% endfor %}
+      </ol>
+    </section>
+    {% endif %}
+  {% endfor %}
+</div>

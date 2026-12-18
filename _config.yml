@@ -1,0 +1,55 @@
+# ---------------------------------------------------------------
+# Site settings — edit these values
+# ---------------------------------------------------------------
+title: Dr. Rakshith N
+author: Dr. Rakshith N
+description: >-
+  Associate Professor, Department of Information Science & Engineering,
+  PES College of Engineering, Mandya. Datasets, simulator guides, ML tutorials
+  and research for engineering students and researchers.
+email: rakshithn@pesce.ac.in
+
+# When you buy a domain, change this to e.g. https://rakshithn.in
+url: "https://rakshithn.github.io"
+baseurl: ""
+
+lang: en_IN
+timezone: Asia/Kolkata
+
+# Profile links (leave blank "" to hide a button)
+scholar: ""
+orcid: "https://orcid.org/0000-0003-4781-7440"
+scopus: "https://www.scopus.com/authid/detail.uri?authorId=57476520900"
+linkedin: ""
+github: ""
+cv: ""          # e.g. /assets/files/cv.pdf
+
+# Visitor counter (free, privacy-friendly): sign up at https://www.goatcounter.com,
+# pick a code (e.g. "rakshithn"), enable "Allow adding visitor counts on your website"
+# in its settings, then put the code here. Leave "" to hide the counter.
+goatcounter: ""
+
+# Google Analytics 4 ID, e.g. G-XXXXXXX (leave blank until you create one)
+google_analytics: ""
+
+# ---------------------------------------------------------------
+# Build settings — no need to change
+# ---------------------------------------------------------------
+markdown: kramdown
+highlighter: rouge
+permalink: /insights/:year/:title/
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-feed
+
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+  - scope: { path: "" }
+    values: { layout: default }
+
+exclude:
+  - README.md
+  - _saved_for_later
