@@ -23,10 +23,9 @@
   </main>
   <footer>
     <div class="wrap">
-      © {{ site.time | date: "%Y" }} {{ site.author }} · Dept. of ISE, PES College of Engineering, Mandya ·
-      <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+      © {{ site.time | date: "%Y" }} {{ site.author }} · Dept. of ISE, PES College of Engineering, Mandya
       {% if site.goatcounter != "" %}
-      <div id="visits" class="visits" hidden>👁 <strong id="visit-count"></strong> visitors since launch</div>
+      <div id="visits" class="visits" hidden>👁 <strong id="visit-count"></strong> <span id="visit-word">visitors</span> since launch</div>
       {% endif %}
     </div>
   </footer>
@@ -36,8 +35,9 @@
     fetch('https://{{ site.goatcounter }}.goatcounter.com/counter/TOTAL.json')
       .then(function (r) { return r.ok ? r.json() : null; })
       .then(function (d) {
-        if (!d || !d.count) return;
+        if (!d || !d.count || d.count === '0') return;
         document.getElementById('visit-count').textContent = d.count;
+        if (d.count === '1') document.getElementById('visit-word').textContent = 'visitor';
         document.getElementById('visits').hidden = false;
       })
       .catch(function () {});
