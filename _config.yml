@@ -24,10 +24,8 @@ linkedin: ""
 github: ""
 cv: ""          # e.g. /assets/files/cv.pdf
 
-# Visitor counter (free, privacy-friendly): sign up at https://www.goatcounter.com,
-# pick a code (e.g. "rakshithn"), enable "Allow adding visitor counts on your website"
-# in its settings, then put the code here. Leave "" to hide the counter.
-goatcounter: ""
+# Visitor counter (GoatCounter code). Leave "" to hide the counter.
+goatcounter: "rakshithn91"
 
 # Google Analytics 4 ID, e.g. G-XXXXXXX (leave blank until you create one)
 google_analytics: ""
