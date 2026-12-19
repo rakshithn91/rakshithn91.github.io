@@ -1,6 +1,6 @@
 // ClassPulse settings
 window.LIVE_CONFIG = {
-  ownerEmail: "YOUR_EMAIL@gmail.com",   // same Google account as in the Firestore rules
+  ownerEmail: "rakshithreads@gmail.com",   // same Google account as in the Firestore rules
   firebase: {
     apiKey: "AIzaSyCylRhqx1V1vY87QOlVp4XkpWc7XOnK2hs",
     authDomain: "classpulse-rakshith.firebaseapp.com",
