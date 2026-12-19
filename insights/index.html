@@ -6,13 +6,34 @@ description: Datasets for ML, IoT and network security projects, ONE simulator a
 <div class="wrap">
   <div class="page-head">
     <h1>Insights for Students &amp; Researchers</h1>
-    <p>Datasets worth using, how to use simulators and tools, and hands-on tutorials, collected from my teaching and research.</p>
+    <p>Live class sessions, datasets worth using, simulator and tool guides, and hands-on tutorials, collected from my teaching and research.</p>
     <div class="links">
+      <a href="#classpulse">ClassPulse</a>
       <a href="#datasets">Datasets</a>
       <a href="#tools">Tools &amp; Simulators</a>
       <a href="#tutorials">Tutorials</a>
     </div>
   </div>
+
+  <section id="classpulse">
+    <div class="pulse-card">
+      <div class="pulse-text">
+        <p class="pulse-kicker">Live in class</p>
+        <h2>ClassPulse</h2>
+        <p>Live quizzes, polls, word clouds and anonymous feedback. Scan the QR on the screen or enter the code to join. No login, no names.</p>
+        <form class="pulse-join" action="{{ '/live/' | relative_url }}" method="get" autocomplete="off">
+          <input name="code" type="text" maxlength="7" placeholder="Enter code" aria-label="Session code" autocapitalize="characters">
+          <button class="btn primary" type="submit">Join</button>
+        </form>
+        <p class="pulse-host">Teacher? <a href="{{ '/host/' | relative_url }}">Host a session</a></p>
+      </div>
+      <ul class="pulse-feats">
+        <li><strong>Quizzes</strong> Self-paced, auto-scored, with answers revealed at the end</li>
+        <li><strong>Live polls</strong> One question at a time, with results and word clouds on the projector</li>
+        <li><strong>Anonymous feedback</strong> Ratings and comments, with no names collected</li>
+      </ul>
+    </div>
+  </section>
 
   <section id="datasets">
     <h2>Dataset Directory</h2>

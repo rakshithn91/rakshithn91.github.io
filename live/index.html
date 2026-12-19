@@ -1,0 +1,44 @@
+---
+layout: default
+title: Join ClassPulse
+description: "ClassPulse: join a quiz, poll or anonymous feedback session with the code shown by your teacher."
+---
+<div class="wrap live-wrap narrow" id="live-app">
+  <div class="demo-banner" id="demo-banner" hidden>
+    <strong>Demo mode:</strong> sessions exist only in this browser until Firebase is connected.
+  </div>
+
+  <!-- Enter code -->
+  <section id="v-join" class="live-view" hidden>
+    <h1>Join ClassPulse</h1>
+    <p class="lead">Enter the code shown on the screen. Your answers are anonymous.</p>
+    <form id="join-form" class="join-form" autocomplete="off">
+      <input id="join-code" type="text" inputmode="text" maxlength="7" placeholder="ABC 123" aria-label="Session code" autocapitalize="characters">
+      <button class="btn primary big" type="submit">Join</button>
+    </form>
+    <p class="err" id="join-msg"></p>
+    <p class="muted host-link">Teacher? <a href="{{ '/host/' | relative_url }}">Host a session</a></p>
+  </section>
+
+  <!-- Answer -->
+  <section id="v-answer" class="live-view" hidden>
+    <p class="join-type" id="a-type"></p>
+    <h1 id="a-title"></h1>
+    <p class="muted" id="a-note">Anonymous: no name or login is collected.</p>
+    <form id="a-form"></form>
+  </section>
+
+  <!-- Message (done / closed / waiting) -->
+  <section id="v-msg" class="live-view" hidden>
+    <div class="done-box">
+      <div class="done-icon" id="m-icon">✓</div>
+      <h1 id="m-title"></h1>
+      <p id="m-text"></p>
+      <div id="m-extra"></div>
+      <p><a href="./" id="m-again">Join another session</a></p>
+    </div>
+  </section>
+</div>
+
+<script src="{{ '/assets/js/live-config.js' | relative_url }}"></script>
+<script type="module" src="{{ '/assets/js/live.js' | relative_url }}"></script>

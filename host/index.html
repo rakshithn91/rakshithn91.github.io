@@ -1,0 +1,91 @@
+---
+layout: default
+title: ClassPulse · Host
+description: Create quizzes, anonymous feedback forms and live polls for students.
+sitemap: false
+---
+<div class="wrap live-wrap" id="host-app">
+  <div class="demo-banner" id="demo-banner" hidden>
+    <strong>Demo mode:</strong> Firebase isn't connected yet, so sessions are saved only in this browser.
+    You can try everything here, and open the join page in another tab to answer as a student.
+  </div>
+
+  <!-- Sign in -->
+  <section id="v-signin" class="live-view" hidden>
+    <h1>ClassPulse</h1>
+    <p class="lead">Run anonymous quizzes, feedback forms and live polls. Students join with a code or QR, with no login needed.</p>
+    <button class="btn primary big" id="btn-signin">Sign in with Google</button>
+    <p class="muted" id="signin-msg"></p>
+  </section>
+
+  <!-- Home: new + past sessions -->
+  <section id="v-home" class="live-view" hidden>
+    <div class="row-between">
+      <h1>ClassPulse sessions</h1>
+      <button class="btn" id="btn-signout">Sign out</button>
+    </div>
+    <h2>Start a new session</h2>
+    <div class="grid new-grid">
+      <button class="card new-card" data-new="quiz"><h3>Quiz</h3><p>Multiple-choice questions with correct answers. Self-paced, auto-scored.</p></button>
+      <button class="card new-card" data-new="feedback"><h3>Anonymous feedback</h3><p>Ratings, choices and open comments. No names collected.</p></button>
+      <button class="card new-card" data-new="poll"><h3>Live poll</h3><p>One question at a time on the projector, with results updating live. Includes word clouds.</p></button>
+    </div>
+    <p class="templates">Or start from a template:
+      <button class="link-btn" data-template="course">Course feedback</button> ·
+      <button class="link-btn" data-template="session">Session / workshop feedback</button> ·
+      <button class="link-btn" data-template="icebreaker">Class warm-up poll</button>
+    </p>
+    <h2>Your sessions</h2>
+    <div id="past-list"><p class="muted">Loading…</p></div>
+  </section>
+
+  <!-- Editor -->
+  <section id="v-editor" class="live-view" hidden>
+    <div class="row-between">
+      <h1 id="ed-heading">New session</h1>
+      <button class="btn" id="ed-cancel">Cancel</button>
+    </div>
+    <label class="field">Title
+      <input id="ed-title" type="text" maxlength="120" placeholder="e.g. Computer Networks – Module 2 quiz">
+    </label>
+    <div id="ed-questions"></div>
+    <div class="add-row" id="ed-add"></div>
+    <div class="ed-foot">
+      <p class="muted" id="ed-msg"></p>
+      <button class="btn primary big" id="ed-start">Save &amp; start session</button>
+    </div>
+  </section>
+
+  <!-- Running session -->
+  <section id="v-run" class="live-view" hidden>
+    <div class="row-between">
+      <button class="btn" id="run-back">← All sessions</button>
+      <div class="run-actions">
+        <button class="btn" id="run-full">Full screen</button>
+        <button class="btn" id="run-csv">Export results (CSV)</button>
+        <button class="btn" id="run-reveal" hidden>Reveal answers</button>
+        <button class="btn primary" id="run-toggle">Close session</button>
+      </div>
+    </div>
+    <div class="join-panel">
+      <div class="join-text">
+        <p class="join-type" id="run-type"></p>
+        <h1 id="run-title"></h1>
+        <p class="join-how">Go to <strong id="run-url"></strong> and enter the code</p>
+        <div class="code-big" id="run-code"></div>
+        <p class="run-stats"><span id="run-status" class="pill"></span> <span id="run-count"></span></p>
+      </div>
+      <div class="qr" id="run-qr"></div>
+    </div>
+    <div class="poll-nav" id="run-pollnav" hidden>
+      <button class="btn" id="poll-prev">← Previous</button>
+      <span id="poll-pos"></span>
+      <button class="btn primary" id="poll-next">Next question →</button>
+    </div>
+    <div id="run-results"></div>
+  </section>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="{{ '/assets/js/live-config.js' | relative_url }}"></script>
+<script type="module" src="{{ '/assets/js/host.js' | relative_url }}"></script>

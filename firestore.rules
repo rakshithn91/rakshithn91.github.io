@@ -1,0 +1,41 @@
+rules_version = '2';
+// Paste this into Firebase console → Firestore Database → Rules, and replace
+// YOUR_EMAIL@gmail.com with the Google account you use on /host/. Then Publish.
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isOwner() {
+      return request.auth != null
+        && request.auth.token.email == 'YOUR_EMAIL@gmail.com'
+        && request.auth.token.email_verified == true;
+    }
+
+    match /sessions/{code} {
+      // Students need to read a session's title and questions to answer it.
+      // Correct quiz answers are NOT stored here (see /private below).
+      allow get: if true;
+      allow list: if isOwner();
+      allow create, update, delete: if isOwner();
+
+      // Quiz answer key: only you can read it.
+      match /private/{doc} {
+        allow read, write: if isOwner();
+      }
+
+      // Responses: anyone may add one while the session is open,
+      // nobody but you can read, change or delete them.
+      match /responses/{id} {
+        allow create: if get(/databases/$(database)/documents/sessions/$(code)).data.status == 'open'
+          && request.resource.data.keys().hasOnly(['answers', 'qid', 'value', 'pid', 'createdAt'])
+          && request.resource.data.createdAt == request.time
+          && (!('answers' in request.resource.data) || request.resource.data.answers.size() <= 60)
+          && (!('value' in request.resource.data)
+              || request.resource.data.value is number
+              || (request.resource.data.value is string && request.resource.data.value.size() <= 500));
+        allow read, delete: if isOwner();
+        allow update: if false;
+      }
+    }
+  }
+}
